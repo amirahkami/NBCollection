@@ -1,0 +1,31 @@
+# macOS
+.AppleDouble
+.DS_Store
+.LSOverride
+.Spotlight-V100
+.Trashes
+._*
+.fseventsd
+Icon?
+
+# Windows
+$RECYCLE.BIN/
+Desktop.ini
+Thumbs.db
+ehthumbs.db
+
+## Python
+__pycache__/
+*.py[cod]
+
+## Jupyter
+.ipynb_checkpoints/
+
+## Virtual environments
+.venv/
+venv/
+
+## IDE settings
+.idea/
+.vscode/
+.cursor/
